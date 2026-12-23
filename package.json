@@ -1,0 +1,76 @@
+{
+  "name": "truenoon-bazi-mcp",
+  "version": "0.1.0",
+  "description": "Deterministic BaZi (Four Pillars of Destiny / 四柱八字 / 四柱推命 / 사주팔자), True Solar Time, Zi Wei Dou Shu, Nine Star Ki, and GanZhi Calendar MCP server for Claude, Cursor, Windsurf, and AI agents.",
+  "license": "MIT",
+  "author": "Truenoon <https://truenoon.io>",
+  "homepage": "https://truenoon.io",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zonzie/truenoon-bazi-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zonzie/truenoon-bazi-mcp/issues"
+  },
+  "mcpName": "io.github.zonzie/truenoon-bazi-mcp",
+  "type": "module",
+  "bin": {
+    "truenoon-bazi-mcp": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "server.json",
+    "smithery.yaml",
+    "glama.json"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run test"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "bazi",
+    "four-pillars",
+    "chinese-astrology",
+    "true-solar-time",
+    "ziwei-doushu",
+    "nine-star-ki",
+    "kyusei-kigaku",
+    "saju",
+    "shichusuimei",
+    "ganzhi",
+    "wuxing",
+    "five-elements",
+    "lunar-calendar",
+    "solar-terms",
+    "claude",
+    "cursor"
+  ],
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "iztro": "^2.6.1",
+    "lunar-typescript": "^1.8.6",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "typescript": "^5.8.3"
+  }
+}
