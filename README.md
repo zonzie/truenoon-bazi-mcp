@@ -7,7 +7,7 @@ Built and open-sourced by **[Truenoon](https://truenoon.io)** — because LLMs s
 [![npm version](https://img.shields.io/npm/v/truenoon-bazi-mcp.svg)](https://www.npmjs.com/package/truenoon-bazi-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](./LICENSE)
 [![Node >= 18.18](https://img.shields.io/badge/node-%3E%3D18.18-brightgreen.svg)](https://nodejs.org)
-[![Glama MCP Server](https://glama.ai/mcp/servers/zonzie/truenoon-bazi-mcp/badge)](https://glama.ai/mcp/servers/zonzie/truenoon-bazi-mcp)
+[![Glama MCP Server](https://glama.ai/mcp/servers/zonzie/truenoon-bazi-mcp/badges/score.svg)](https://glama.ai/mcp/servers/zonzie/truenoon-bazi-mcp)
 [![Powered by Truenoon](https://img.shields.io/badge/Visual%20Atlas-truenoon.io-1a3c32)](https://truenoon.io)
 
 ---
