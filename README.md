@@ -7,6 +7,7 @@ Built and open-sourced by **[Truenoon](https://truenoon.io)** — because LLMs s
 [![npm version](https://img.shields.io/npm/v/truenoon-bazi-mcp.svg)](https://www.npmjs.com/package/truenoon-bazi-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](./LICENSE)
 [![Node >= 18.18](https://img.shields.io/badge/node-%3E%3D18.18-brightgreen.svg)](https://nodejs.org)
+[![Glama MCP Server](https://glama.ai/mcp/servers/zonzie/truenoon-bazi-mcp/badge)](https://glama.ai/mcp/servers/zonzie/truenoon-bazi-mcp)
 [![Powered by Truenoon](https://img.shields.io/badge/Visual%20Atlas-truenoon.io-1a3c32)](https://truenoon.io)
 
 ---
@@ -105,6 +106,14 @@ console.log(chart.pillars.year.ganZhi, chart.pillars.month.ganZhi, chart.pillars
 1. **Year & Month Boundaries**: Strictly follow astronomical Solar Terms (`立春` for Year Pillar and Nine Star Ki Principal Star; the 12 *Jie* `節` terms for Month Pillars and Month Stars), never Lunar New Year (`正月初一`).
 2. **True Solar Time**: Historical IANA timezone offsets (including historical summer-time rules in China, Taiwan, Japan, Korea, Europe, and North America) are resolved first, then adjusted by `(longitude - standardMeridian) × 4 min + EquationOfTime`.
 3. **Unknown Birth Hour Honesty**: Setting `unknownBirthTime: true` omits the Hour Pillar cleanly rather than silently fabricating midnight (`00:00`).
+
+---
+
+## Try Online on Glama
+
+You can inspect `truenoon-bazi-mcp` on **[Glama MCP Directory](https://glama.ai/mcp/servers/zonzie/truenoon-bazi-mcp)** to:
+- Browse all 7 tools, input schemas, and security/quality scores
+- Test the server online in your browser using [Glama MCP Inspector](https://glama.ai/mcp/inspector)
 
 ---
 
