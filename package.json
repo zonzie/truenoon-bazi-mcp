@@ -15,7 +15,7 @@
   "mcpName": "io.github.zonzie/truenoon-bazi-mcp",
   "type": "module",
   "bin": {
-    "truenoon-bazi-mcp": "./dist/cli.js"
+    "truenoon-bazi-mcp": "dist/cli.js"
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
