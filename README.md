@@ -30,7 +30,8 @@ Prefer exploring visual astrolabes and interactive monographs in the browser?
 - **[Nine Star Ki Calculator & Lo Shu Astrolabe](https://truenoon.io/nine-star-ki-calculator)** — 3-Star Code (`Honmei / Getsumei / Keisha`) & Compatibility
 - **[Sexagenary GanZhi Date Converter & Reverse Lookup](https://truenoon.io/ganzhi-date-converter)** — 1900–2100 Pillars ↔ Gregorian Dates
 - **[2027 Year of the Fire Goat (Ding Wei) Almanac](https://truenoon.io/2027-bazi-fortune)** — Personal Tai Sui & Day Master Annual Overlay
-- **[20-Chapter Interactive Sample Monograph](https://truenoon.io/sample-report)** ([中文样例](https://truenoon.io/zh-CN/sample-report))
+- **[20-Chapter Interactive Sample Monograph](https://truenoon.io/sample-report)** ([简体中文](https://truenoon.io/zh-CN/sample-report) · [繁體中文](https://truenoon.io/zh-TW/sample-report) · [日本語・和紙手札](https://truenoon.io/ja/sample-report) · [한국어·한지 명식집](https://truenoon.io/ko/sample-report))
+- **Multilingual Web Editions**: [English](https://truenoon.io) · [简体中文八字排盘](https://truenoon.io/zh-CN/bazi-calculator) · [繁體中文生辰八字排盤](https://truenoon.io/zh-TW/bazi-calculator) · [日本語 四柱推命](https://truenoon.io/ja/bazi-calculator) & [九星気学](https://truenoon.io/ja/nine-star-ki-calculator) · [한국어 무료 사주팔자 만세력](https://truenoon.io/ko/bazi-calculator)
 
 ---
 
