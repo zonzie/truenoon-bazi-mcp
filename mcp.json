@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "truenoon-bazi": {
+      "command": "npx",
+      "args": ["-y", "truenoon-bazi-mcp"]
+    }
+  }
+}
