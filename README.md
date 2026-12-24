@@ -9,6 +9,8 @@ Built and open-sourced by **[Truenoon](https://truenoon.io)** — because LLMs s
 [![Node >= 18.18](https://img.shields.io/badge/node-%3E%3D18.18-brightgreen.svg)](https://nodejs.org)
 [![Glama MCP Server](https://glama.ai/mcp/servers/zonzie/truenoon-bazi-mcp/badges/score.svg)](https://glama.ai/mcp/servers/zonzie/truenoon-bazi-mcp)
 [![Powered by Truenoon](https://img.shields.io/badge/Visual%20Atlas-truenoon.io-1a3c32)](https://truenoon.io)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-zonzie-truenoon-bazi-mcp-207071a5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-zonzie-truenoon-bazi-mcp-207071a5)
+
 
 ---
 
